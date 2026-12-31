@@ -1,0 +1,18 @@
+{
+  "name": "schupeno",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  "ai": { "binding": "AI" },
+  "d1_databases": [{ "binding": "DB", "database_name": "schupeno", "database_id": "4006f9a9-00ee-4def-948f-94a4e7da7ad3" }],
+  "triggers": { "crons": ["17 * * * *"] },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://emillion-lab.github.io",
+    "MODEL": "@cf/openai/gpt-oss-120b",
+    "MAX_FILE_BYTES": "5000000",
+    // D1 на безплатния план е до 500 MB на база
+    "MAX_TOTAL_BYTES": "400000000",
+    "MAX_PER_IP_DAY": "3",
+    "MAX_PER_DAY": "30",
+    "DIAG_PER_RUN": "2"
+  }
+}
